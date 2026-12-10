@@ -1,0 +1,16 @@
+{
+  "type": "quote",
+  "payload": {
+    "type": "swap_quote",
+    "kas_amount": 100,
+    "sat_amount": 5009,
+    "price": 50.61,
+    "p2p_price": 50,
+    "fee": { "kas_spend": 0.001815, "btc_spend": 0, "ln_fee": 51, "kas_fund": 0, "btc_fund": 0 },
+    "implied_kas": 100,
+    "valid_until": 1796927633
+  },
+  "pubkey": "51f834eacf4ceb5a4ad53cd9cd62a40dc9ad02ff228cc364ca380768fda610bc",
+  "signature": "4abb435607de4f2e3bc6d308425d98fa55ec342a877a4276d1a2ead39019daa61b012bf377c9060a9b64d041ecd460f5dc5a1a1d85fee09dd82f4f9e9f29eb66",
+  "error": null
+}

@@ -1,2 +1,20 @@
-/node_modules
-/dist
+node_modules/
+dist/
+dist-electron/
+release/
+test-results/
+playwright-report/
+e2e-out/
+*.log
+*.local
+.env*
+.DS_Store
+.idea/
+.vscode/
+.claude/
+
+# Fetched by scripts/fetch-wasm.mjs from the rusty-kaspa release in wasm.lock.json
+src/wasm/
+
+# Local specification (not tracked)
+kaspa-taker-ui.SPEC.md

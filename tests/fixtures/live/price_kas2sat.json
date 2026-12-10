@@ -1,0 +1,11 @@
+{
+  "type": "price",
+  "payload": {
+    "type": "swap_price",
+    "offers": { "51": [51.31, 1, 5], "50": [50.61, 5, 100], "49": [49.41, 100, 1000] },
+    "valid_until": 1796927631
+  },
+  "pubkey": "51f834eacf4ceb5a4ad53cd9cd62a40dc9ad02ff228cc364ca380768fda610bc",
+  "signature": "38d49bfa1d04ec768a3d0742e5a87a1049add44ea4570029e14aed691c71c8affd1debf75a6de41b0ee425b1cfb3bb7625610c725c64b69a30db287fadc3ef42",
+  "error": null
+}
