@@ -42,7 +42,7 @@ npm run electron:linux   # Linux x64 → release/
 npm run electron:win     # Windows x64 → release/
 ```
 
-To publish a GitHub release, set `version` in `package.json`, push it, then run **Actions → Release → Run workflow**. It builds Linux (AppImage, deb) and Windows (installer, portable) packages and publishes them as release `v<version>`.
+Every push to `master` publishes a GitHub release `v<version>` (Linux AppImage and deb, Windows installer and portable), with `version` taken from `package.json`. Bump it to publish a new release; an already released version is skipped.
 
 ---
 
