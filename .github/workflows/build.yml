@@ -1,10 +1,10 @@
 name: Build
 
-# Pull requests and pushes: checks (typecheck, lint, unit + integration tests, smoke run of the real app).
-# Packaging and GitHub releases: release.yml.
+# Runs only on pushes to master (merges included) or by hand. Checks (typecheck, lint, unit + integration tests,
+# smoke run of the real app); then, after they pass: if package.json's version has no release yet,
+# package the app for Linux and Windows and publish the GitHub release v<version>. Bump the version to release.
 # The mainnet end-to-end suite (npm run test:e2e) needs Tor, funds and a person, so it never runs here.
 on:
-  pull_request:
   push:
     branches: [master]
   workflow_dispatch:
@@ -38,3 +38,79 @@ jobs:
           sudo chown root:root node_modules/electron/dist/chrome-sandbox
           sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
       - run: xvfb-run -a npm run test:smoke
+
+  version:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      exists: ${{ steps.tag.outputs.exists }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: v
+        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+      - id: tag
+        name: Skip if this version is already released
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${{ github.repository }}/git/ref/tags/v${{ steps.v.outputs.version }}" >/dev/null 2>&1; then
+            echo "::notice::v${{ steps.v.outputs.version }} is already released: bump the version in package.json to publish a new one"
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  package:
+    needs: version
+    if: needs.version.outputs.exists == 'false'
+    strategy:
+      matrix:
+        include:
+          - os: ubuntu-latest
+            script: electron:linux
+          - os: windows-latest
+            script: electron:win
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      # Builds the app (fetching the pinned Kaspa WASM SDK) and packages it into release/.
+      - run: npm run ${{ matrix.script }}
+      - uses: actions/upload-artifact@v5
+        with:
+          name: release-${{ matrix.os }}
+          path: |
+            release/*.AppImage
+            release/*.deb
+            release/*.exe
+          if-no-files-found: error
+
+  publish:
+    needs: [version, package]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: release
+          merge-multiple: true
+      - name: Checksums
+        run: cd release && sha256sum * > SHA256SUMS.txt
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v${{ needs.version.outputs.version }}
+        run: |
+          gh release create "$TAG" release/* \
+            --repo "${{ github.repository }}" \
+            --target "${{ github.sha }}" \
+            --title "KaspaSwap Taker $TAG" \
+            --generate-notes
