@@ -1,0 +1,10 @@
+dist
+dist-electron
+release
+src/wasm
+node_modules
+test-results
+playwright-report
+e2e-out
+package-lock.json
+kaspa-taker-ui.SPEC.md

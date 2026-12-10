@@ -1,0 +1,8 @@
+{
+  "repository": "kaspanet/rusty-kaspa",
+  "tag": "v2.1.0",
+  "asset": "kaspa-wasm32-sdk-v2.1.0.zip",
+  "sha256": "ba674e109ff5dd8bedc4dc2ee8a5ecdf4b600b1178a541d77888ec58310b6124",
+  "prefix": "kaspa-wasm32-sdk/web/kaspa/",
+  "files": ["kaspa.js", "kaspa.d.ts", "kaspa_bg.wasm", "kaspa_bg.wasm.d.ts", "package.json", "LICENSE"]
+}

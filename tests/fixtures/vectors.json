@@ -1,0 +1,2235 @@
+{
+  "generatedFrom": "satkas",
+  "contracts": [
+    {
+      "secretHash": "d58d4d7b783faf256a4f481bcd5c8bb721a2f1a9b7b22a738bc5930e808ed8fa",
+      "receiverPkh": "a7103ef4771b566279e501639162526d4769529367ef0859cb6098fe39cf32ec",
+      "senderPkh": "1d7844d8581a4325e0700464786e6976322d0420bc247e44197f1dcc530df478",
+      "locktimeMs": "1",
+      "script": "6382012088a820d58d4d7b783faf256a4f481bcd5c8bb721a2f1a9b7b22a738bc5930e808ed8fa8876aa20a7103ef4771b566279e501639162526d4769529367ef0859cb6098fe39cf32ec6751b076aa201d7844d8581a4325e0700464786e6976322d0420bc247e44197f1dcc530df4786888ac",
+      "p2sh": "kaspa:pz78aggnjysgjvzxwmwcwp76pprrnyqh4z8jv0hu2e22ndjdk8eqk6jt2qcnt"
+    },
+    {
+      "secretHash": "0e81f017a0a635578e22bc72e604d4ca3e253be1b1237f1d24859ff875adb6ee",
+      "receiverPkh": "32013aa8b24cf07e37c45e046549668cff524d0759bd8a4b2b18297c0d1bea0b",
+      "senderPkh": "f6a2c1a364ced3e662135a7f988248614f554112c031cd1d1d8b51a0c3671247",
+      "locktimeMs": "127",
+      "script": "6382012088a8200e81f017a0a635578e22bc72e604d4ca3e253be1b1237f1d24859ff875adb6ee8876aa2032013aa8b24cf07e37c45e046549668cff524d0759bd8a4b2b18297c0d1bea0b67017fb076aa20f6a2c1a364ced3e662135a7f988248614f554112c031cd1d1d8b51a0c36712476888ac",
+      "p2sh": "kaspa:pp9c2f60hn0y58hzxnh8np24h8lxk5t544g0nuqxwstu0sv4u5lx5emxhapws"
+    },
+    {
+      "secretHash": "7206d1b262f7f1916692c28ed66cb4b112f87a2692854cb418ec1f9e252f46b8",
+      "receiverPkh": "719076c9c9110305d9e74bdfb6837e6f1b0513f895d3ede821129f110aceade7",
+      "senderPkh": "92c1dfc32745eb17da53c0a8815f4fd37fdd46444571ef7cab89ab2dd642f078",
+      "locktimeMs": "128",
+      "script": "6382012088a8207206d1b262f7f1916692c28ed66cb4b112f87a2692854cb418ec1f9e252f46b88876aa20719076c9c9110305d9e74bdfb6837e6f1b0513f895d3ede821129f110aceade7670180b076aa2092c1dfc32745eb17da53c0a8815f4fd37fdd46444571ef7cab89ab2dd642f0786888ac",
+      "p2sh": "kaspa:pq7yezne9kmk4pdj4x6hk724hvygy9fp6d8awlqpe6cgks53kcuazfyjj8ldr"
+    },
+    {
+      "secretHash": "a90f5711e82542de1f503d9dd873fd4d2cbec4b6b57701fecafad6f45901225b",
+      "receiverPkh": "04bc0c1b0ba649439c1bc97d8c4dde978c626515e1e0a5826f136019e9a5988d",
+      "senderPkh": "12b32c084f3523b6f2fdda7472031239a0cb07daa07a2e8948574480d8b5939b",
+      "locktimeMs": "255",
+      "script": "6382012088a820a90f5711e82542de1f503d9dd873fd4d2cbec4b6b57701fecafad6f45901225b8876aa2004bc0c1b0ba649439c1bc97d8c4dde978c626515e1e0a5826f136019e9a5988d6701ffb076aa2012b32c084f3523b6f2fdda7472031239a0cb07daa07a2e8948574480d8b5939b6888ac",
+      "p2sh": "kaspa:prlj3gjut6yg2drksdgk6pgh54dqqw36ha3hs4ucz8asj7z9p73hzaafvjkyj"
+    },
+    {
+      "secretHash": "a2341be28cd1307648cb0d6dceb1314de14d01bee21bc336f0762008d1551ffc",
+      "receiverPkh": "56e67c6ac842b85426e27331d36ca73fc2e487279bffd51703b8fabafc31d6d3",
+      "senderPkh": "2d30130eecdf08af799dd5be2f8218d3f535558c6052e2a33ecb43dc728c2cbf",
+      "locktimeMs": "256",
+      "script": "6382012088a820a2341be28cd1307648cb0d6dceb1314de14d01bee21bc336f0762008d1551ffc8876aa2056e67c6ac842b85426e27331d36ca73fc2e487279bffd51703b8fabafc31d6d367020001b076aa202d30130eecdf08af799dd5be2f8218d3f535558c6052e2a33ecb43dc728c2cbf6888ac",
+      "p2sh": "kaspa:pp3mlgjdzxnwu2c4qcp2g4l8p248wmp9wwnfzgy92j0qej6zdp6qjsfr6hzef"
+    },
+    {
+      "secretHash": "7a38ae085ed005aa19f1eedbeb2822030b6e6b48ca7705270ff38580a71c92e5",
+      "receiverPkh": "415fa23c5cc3ae0fb0935b203c53fbf4b9c9e3e99e6ec289bc3dc1a5fb9199ba",
+      "senderPkh": "3be043ade12a0c989aef4e92c440d36af1fb6b25421f56d1da1781e76e932772",
+      "locktimeMs": "65535",
+      "script": "6382012088a8207a38ae085ed005aa19f1eedbeb2822030b6e6b48ca7705270ff38580a71c92e58876aa20415fa23c5cc3ae0fb0935b203c53fbf4b9c9e3e99e6ec289bc3dc1a5fb9199ba6702ffffb076aa203be043ade12a0c989aef4e92c440d36af1fb6b25421f56d1da1781e76e9327726888ac",
+      "p2sh": "kaspa:prd69n2dmnsdeczncv5zdwcjrdgxqlzcvm55sg25gkveacetkdgzqu0l7u2xr"
+    },
+    {
+      "secretHash": "5fdad1c09acffbf654452fbff21ed0c4289ced6c578be255577cfbd6acd3f354",
+      "receiverPkh": "5995703692b8310c1ee9d891da1252deaf4fc9d107769484e8b46da692342429",
+      "senderPkh": "5a9856aa2e3ddf760011ac722a20816f0ce2df175d71580ab505e241854e446b",
+      "locktimeMs": "65536",
+      "script": "6382012088a8205fdad1c09acffbf654452fbff21ed0c4289ced6c578be255577cfbd6acd3f3548876aa205995703692b8310c1ee9d891da1252deaf4fc9d107769484e8b46da6923424296703000001b076aa205a9856aa2e3ddf760011ac722a20816f0ce2df175d71580ab505e241854e446b6888ac",
+      "p2sh": "kaspa:prrnyxzhxzrjfckrgqtkk2e024dfrehvapmv5rhyg5frvqtexdh9g8f9lleg7"
+    },
+    {
+      "secretHash": "42b41ffd6a920947cd218d4a6ec8cf924ea852b53776f92d85311027d88b05ff",
+      "receiverPkh": "25325be54be0c51551552cbb5cdd45536c43df24b9bcfbe5ffe64c0279b22b9c",
+      "senderPkh": "36ddb9a1c8a96b5441cd022e4b6e6c413c75cbfb1c2abe35cb7ec49c99bed026",
+      "locktimeMs": "2147483648",
+      "script": "6382012088a82042b41ffd6a920947cd218d4a6ec8cf924ea852b53776f92d85311027d88b05ff8876aa2025325be54be0c51551552cbb5cdd45536c43df24b9bcfbe5ffe64c0279b22b9c670400000080b076aa2036ddb9a1c8a96b5441cd022e4b6e6c413c75cbfb1c2abe35cb7ec49c99bed0266888ac",
+      "p2sh": "kaspa:pqsmgyg5xmv22ms3wumvnr3h64qac5w73fp5ww74p5527rse73ktv5669efn6"
+    },
+    {
+      "secretHash": "04f66f4c1dee58f154f59f631e7759f589115a54cdce94964d7337afaf3486fb",
+      "receiverPkh": "1e5c857d594786c9d6587dd048f223cd23a1a6130830c0762769fba33a8a89c1",
+      "senderPkh": "2a1902ac40eda82575266c440ff0eba2f8868f6230149eaa445a3a073009e2a8",
+      "locktimeMs": "4294967296",
+      "script": "6382012088a82004f66f4c1dee58f154f59f631e7759f589115a54cdce94964d7337afaf3486fb8876aa201e5c857d594786c9d6587dd048f223cd23a1a6130830c0762769fba33a8a89c167050000000001b076aa202a1902ac40eda82575266c440ff0eba2f8868f6230149eaa445a3a073009e2a86888ac",
+      "p2sh": "kaspa:prhwuj3qdancrz2dcsy907swahzqw400e90u84d8q9443y849wu6qc2vk87df"
+    },
+    {
+      "secretHash": "f314d68413af8987d6eaacbc57ba291e1259f4f524fdb28c17b449f61ed818cc",
+      "receiverPkh": "e6a33ca1623f737ecc53e7229802e12da79e5c183ba3c3bbf4b1542c973e7917",
+      "senderPkh": "d29f6cd360c9a270010e71a739178aac7ffb1c9a429c1cdf6289787866d93c45",
+      "locktimeMs": "1099511627776",
+      "script": "6382012088a820f314d68413af8987d6eaacbc57ba291e1259f4f524fdb28c17b449f61ed818cc8876aa20e6a33ca1623f737ecc53e7229802e12da79e5c183ba3c3bbf4b1542c973e79176706000000000001b076aa20d29f6cd360c9a270010e71a739178aac7ffb1c9a429c1cdf6289787866d93c456888ac",
+      "p2sh": "kaspa:pqpgry9gsn55rn4vazwugdxl6a8w5y4pe0tzq4l5420aragms226y69ds97zh"
+    },
+    {
+      "secretHash": "2c7cd5ae61e8a5912775d82fbbb2ce6eca4b31af63ee8e5077c9ab522ce45b8f",
+      "receiverPkh": "1a992f91278cb3776889062838c603f62a03d2155a17e33b69bae03139b579e0",
+      "senderPkh": "4b1dd62469951b0a08bb82cf63949a5e10528e91a4467a0e75c96f35633559be",
+      "locktimeMs": "1796927632000",
+      "script": "6382012088a8202c7cd5ae61e8a5912775d82fbbb2ce6eca4b31af63ee8e5077c9ab522ce45b8f8876aa201a992f91278cb3776889062838c603f62a03d2155a17e33b69bae03139b579e0670680b23b61a201b076aa204b1dd62469951b0a08bb82cf63949a5e10528e91a4467a0e75c96f35633559be6888ac",
+      "p2sh": "kaspa:pqny72qrvpcyjhae254z2522l0p7xaaryv4ednddfek5f4mak89zz986zfacm"
+    },
+    {
+      "secretHash": "1641f1e92bf9a49f2e8c0c22f3c5235c59dcb5a951bac80e7668441b79ef6a7a",
+      "receiverPkh": "6c7bdc8046ba6bf3ef149b995b04929d548bab86973d727ca1cbd0303f862e33",
+      "senderPkh": "72e7f6051c0b9d6115aedfce1976e74275213e84795877aff882c0f765aa991a",
+      "locktimeMs": "1765400000000",
+      "script": "6382012088a8201641f1e92bf9a49f2e8c0c22f3c5235c59dcb5a951bac80e7668441b79ef6a7a8876aa206c7bdc8046ba6bf3ef149b995b04929d548bab86973d727ca1cbd0303f862e33670600360a0a9b01b076aa2072e7f6051c0b9d6115aedfce1976e74275213e84795877aff882c0f765aa991a6888ac",
+      "p2sh": "kaspa:ppx0hcj6nyskqcs8057few8vr06s9xalgqtj8cedslyemg6cn7jsx6xaep30p"
+    },
+    {
+      "secretHash": "ea52eae167f055d222fadf79b70b47c7a0cfe99d20000023684af25a78164c24",
+      "receiverPkh": "befe7e63912e486deb357a8116da757b6bed6d571d36da0fce0cf78b1670d4e5",
+      "senderPkh": "b6cfd2d192ef1510a6a08b312e5a10d9f2d133005843dda932c484da3db02d86",
+      "locktimeMs": "281474976710655",
+      "script": "6382012088a820ea52eae167f055d222fadf79b70b47c7a0cfe99d20000023684af25a78164c248876aa20befe7e63912e486deb357a8116da757b6bed6d571d36da0fce0cf78b1670d4e56706ffffffffffffb076aa20b6cfd2d192ef1510a6a08b312e5a10d9f2d133005843dda932c484da3db02d866888ac",
+      "p2sh": "kaspa:pq5x50twj49qjeyrz999pwudq2relc6uy8307dya3vx7xaae4g9cu0zpa8yq0"
+    },
+    {
+      "secretHash": "73655d8e433ecad535ec7c6cd12c9c3e8bac7254476ee9be99d271c79cc826e3",
+      "receiverPkh": "b30e217fd6257be8c19ba8dbdec84e4102c1d3ae4bc8897f930ddfdde389afd4",
+      "senderPkh": "4ca5d9e906cabafe710d4807f0403a2a2974e7743bf4f218797cf2ae34334ce9",
+      "locktimeMs": "72057594037927936",
+      "script": "6382012088a82073655d8e433ecad535ec7c6cd12c9c3e8bac7254476ee9be99d271c79cc826e38876aa20b30e217fd6257be8c19ba8dbdec84e4102c1d3ae4bc8897f930ddfdde389afd467080000000000000001b076aa204ca5d9e906cabafe710d4807f0403a2a2974e7743bf4f218797cf2ae34334ce96888ac",
+      "p2sh": "kaspa:pppsyyxpmyz785qkgsl7q5m6gt48dpj90egvpm0szfw72g4f0zn7gxf4age6r"
+    }
+  ],
+  "addresses": [
+    {
+      "pubkey": "ec07740e40c37ffeaf9b3204b7798a438a293bcef4f33f070fdb52151598a312",
+      "address": "kaspa:qrkqwaqwgrphll40nveqfdme3fpc52fmem60x0c8pld4y9g4nz33yewu0q8wq",
+      "pkh": "4c3b089b15bfd0dc268f4f5f26425b5a3c1ce420942a13e3b4b128b7980505cb"
+    },
+    {
+      "pubkey": "32a89d131b94df34d9bab170cf31332be4a4739dda5485ff64ba5ee5dc538a43",
+      "address": "kaspa:qqe238gnrw2d7dxeh2chpne3xv47ffrnnhd9fp0lvja9aewu2w9yx327t4aut",
+      "pkh": "111085f545d5a0296f9eeaf6e02845afaa1467d9ff273fbaddf71a3656204571"
+    },
+    {
+      "pubkey": "c040befca4c919e2af846efe98627ab3a45bf9f4c6a944aeebfacc53884859c0",
+      "address": "kaspa:qrqyp0hu5ny3nc40s3h0axrz02e6gkle7nr2j39wa0avc5ugfpvuq0gnj7y47",
+      "pkh": "8b3e6689fa0a454585792b06200d3e4785bb2be6870dc431c0d75eadda750942"
+    },
+    {
+      "pubkey": "826418db7d89031f39620bfa9ca5a3a18a085ca84c0eca924c3498bdf29a7a60",
+      "address": "kaspa:qzpxgxxm0kysx8eevg9l48995wsc5zzu4pxqaj5jfs6f300jnfaxq0u58jxlr",
+      "pkh": "60ed1526f2de80c6f27a20081ef59857ed93cc7a0648644e22847e838e2bf251"
+    },
+    {
+      "pubkey": "efb3a9f38e7b6d250bfa9e89b9b70b7a35f6d1076b022033dd32295c62af24c1",
+      "address": "kaspa:qrhm820n3eak6fgtl20gnwdhpdartak3qa4sygpnm5ezjhrz4ujvzjruyytyw",
+      "pkh": "e2f70941a79226c40d65dba94531313d88ac3e49731d2db53b68aef839b03a51"
+    },
+    {
+      "pubkey": "f862e46ade093137bb07affba57d3713c4ddc8c6b1d6edb7f2a28710428b68e3",
+      "address": "kaspa:qrux9er2mcynzdamq7hlhftaxufufhwgc6cadmdh723gwyzz3d5wxv8nmheyf",
+      "pkh": "4c02e02dad10578337b3702c5c9cbbb0d1ec1272c1863f211c5ebd4d0025185a"
+    }
+  ],
+  "spendScripts": [
+    {
+      "refund": false,
+      "signature": "0f493e6e014fbe05f0cd225f398cc4927e427155482896e3b69212cf65a93941afb6134dac15852e3af96f0b9773b36fae98a61bd77ba88b6d8dae59d23dc67447",
+      "pubkey": "893f0c929050e74a9e4f84a87843200dbc3e94d2e4ac42ab0026b99c788ebf02",
+      "secret": "01346c6d74c30ae9197cabc46657a10b0459c6860acc0947a8b9908fd54873b7",
+      "contract": "6382012088a82009b8101e04d8b419185922b3e5603786cc56e3a21184ffbe39c4eda31cc13ee08876aa202bc1ade378faa2346c885e4131c9da4caa9883b77ef791957aff1157b302e818670680b23b61a201b076aa20f997c2c09aac1eab406cfbe58d447dad1e7ac7f9f4214fd8a581c8d71e9291796888ac",
+      "script": "410f493e6e014fbe05f0cd225f398cc4927e427155482896e3b69212cf65a93941afb6134dac15852e3af96f0b9773b36fae98a61bd77ba88b6d8dae59d23dc6744720893f0c929050e74a9e4f84a87843200dbc3e94d2e4ac42ab0026b99c788ebf022001346c6d74c30ae9197cabc46657a10b0459c6860acc0947a8b9908fd54873b7514c7a6382012088a82009b8101e04d8b419185922b3e5603786cc56e3a21184ffbe39c4eda31cc13ee08876aa202bc1ade378faa2346c885e4131c9da4caa9883b77ef791957aff1157b302e818670680b23b61a201b076aa20f997c2c09aac1eab406cfbe58d447dad1e7ac7f9f4214fd8a581c8d71e9291796888ac"
+    },
+    {
+      "refund": true,
+      "signature": "1ed1aaeb255d5dd35366736c72dec615c78d3227845f7fad4149fa2e400413e05f46006ba940b75a2a4a354e3ba9ec8c55532f0ef42de166103742b384d6a1c15f",
+      "pubkey": "63388535637baff56322260f5b5f55dd38f52181fa54c8cc3966fd143e787c2c",
+      "secret": null,
+      "contract": "6382012088a820a0173e1107f6160d0acf4e8ba507520fc114b1bca5de7916bad6d23cdf52881a8876aa202df03130d45a345ef3b49166b1164cfc357fbc18595646607663e74f8d3b2c39670680b23b61a201b076aa2080c2686a76d4c164c3750d7dfd173d08ff215a51f3dcae3d6bf5da58ea30386e6888ac",
+      "script": "411ed1aaeb255d5dd35366736c72dec615c78d3227845f7fad4149fa2e400413e05f46006ba940b75a2a4a354e3ba9ec8c55532f0ef42de166103742b384d6a1c15f2063388535637baff56322260f5b5f55dd38f52181fa54c8cc3966fd143e787c2c004c7a6382012088a820a0173e1107f6160d0acf4e8ba507520fc114b1bca5de7916bad6d23cdf52881a8876aa202df03130d45a345ef3b49166b1164cfc357fbc18595646607663e74f8d3b2c39670680b23b61a201b076aa2080c2686a76d4c164c3750d7dfd173d08ff215a51f3dcae3d6bf5da58ea30386e6888ac"
+    }
+  ],
+  "masses": [
+    {
+      "sompi": "1",
+      "spend": 1815,
+      "funding": 1000000000001
+    },
+    {
+      "sompi": "50000000",
+      "spend": 1815,
+      "funding": 20001
+    },
+    {
+      "sompi": "100000000",
+      "spend": 1815,
+      "funding": 10001
+    },
+    {
+      "sompi": "1000000000",
+      "spend": 1815,
+      "funding": 2047
+    },
+    {
+      "sompi": "10000000000",
+      "spend": 1815,
+      "funding": 2047
+    },
+    {
+      "sompi": "1000000000000",
+      "spend": 1815,
+      "funding": 2047
+    }
+  ],
+  "locks": [
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 40.65,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [24.60024601, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 5009
+      },
+      "price": 157.1,
+      "fees": {
+        "kas_spend": 0.00393934,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00130567,
+        "btc_fund": 0
+      },
+      "locks": [31.882844549999998, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1
+      },
+      "price": 107.0,
+      "fees": {
+        "kas_spend": 0.00088715,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1.00088715, 128]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 100000
+      },
+      "price": 31.18,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [3207.18409236, 100000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 2079452
+      },
+      "price": 93.76,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.0029695,
+        "btc_fund": 0
+      },
+      "locks": [22178.66894198, 2079452]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 10
+      },
+      "price": 195.1709,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [10, 1950]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 100
+      },
+      "price": 137.32,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [100, 13711]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 35.9,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [27.88481836, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 145.5663,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [7.00893135, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 62.1095,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.0055765,
+        "btc_fund": 0
+      },
+      "locks": [16.10240653, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 84.5,
+      "fees": {
+        "kas_spend": 0.00731021,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1, 82]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 3519996
+      },
+      "price": 163.6,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00689076,
+        "btc_fund": 0
+      },
+      "locks": [21515.8610799, 3519996]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 1000
+      },
+      "price": 91.58,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00327626,
+        "btc_fund": 0
+      },
+      "locks": [10.91613845, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 30755.044991
+      },
+      "price": 162.15,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [30755.044991, 4986929]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 31.5,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 38885]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 37835.30263459
+      },
+      "price": 194.7,
+      "fees": {
+        "kas_spend": 0.00176493,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [37835.30263459, 7366532]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 135.1,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00534208,
+        "btc_fund": 0
+      },
+      "locks": [7.40932643, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 82.2,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1234.50181, 101497]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 1000
+      },
+      "price": 153.0,
+      "fees": {
+        "kas_spend": 0.0026135,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00863416,
+        "btc_fund": 0
+      },
+      "locks": [6.527313550000001, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 191.46,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 387,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [7.24614802, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 47234.56
+      },
+      "price": 97.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 96,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [47234.56, 4581849]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 4748261
+      },
+      "price": 157.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 350,
+        "kas_fund": 0.00148618,
+        "btc_fund": 0
+      },
+      "locks": [30245.93174631, 4748261]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 15.17,
+      "fees": {
+        "kas_spend": 0.00072855,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [330.19189533, 5009]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 2135160
+      },
+      "price": 45.8,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00220816,
+        "btc_fund": 0
+      },
+      "locks": [46619.23761787, 2135160]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1
+      },
+      "price": 162.9548,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1, 183]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 39505.072825
+      },
+      "price": 118.3,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00802972,
+        "btc_fund": 0
+      },
+      "locks": [39505.074635000004, 4673453]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 3090584
+      },
+      "price": 149.5,
+      "fees": {
+        "kas_spend": 0.00962124,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [20672.80267558, 3090584]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 100
+      },
+      "price": 101.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [100, 10079]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 36241.59
+      },
+      "price": 31.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 236,
+        "kas_fund": 0.00621257,
+        "btc_fund": 0
+      },
+      "locks": [36241.59181, 1123726]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 3554401
+      },
+      "price": 132.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [26927.278256029997, 3554401]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 10
+      },
+      "price": 134.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [10, 1339]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 37.9,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [26.4116095, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 794038
+      },
+      "price": 151.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00102189,
+        "btc_fund": 0
+      },
+      "locks": [5258.52877943, 794038]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 39.67,
+      "fees": {
+        "kas_spend": 0.0033481,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1, 39]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 38.9446,
+      "fees": {
+        "kas_spend": 9.651e-5,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 48057]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1
+      },
+      "price": 124.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1.001815, 125]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 7.0,
+      "fees": {
+        "kas_spend": 0.00997801,
+        "btc_spend": 0,
+        "ln_fee": 312,
+        "kas_fund": 0.00552883,
+        "btc_fund": 0
+      },
+      "locks": [1234.50997801, 8954]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 100000
+      },
+      "price": 52.6,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1901.14068441, 100000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 10
+      },
+      "price": 153.9,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00481209,
+        "btc_fund": 0
+      },
+      "locks": [10, 1537]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 3351787
+      },
+      "price": 133.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [25201.55639098, 3351787]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 5009
+      },
+      "price": 164.8,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [30.39441747, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 1000
+      },
+      "price": 142.5981,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00144363,
+        "btc_fund": 0
+      },
+      "locks": [7.01127252, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 1000
+      },
+      "price": 121.6688,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [8.216986960000002, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 1000
+      },
+      "price": 192.4649,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00695133,
+        "btc_fund": 0
+      },
+      "locks": [5.18880124, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 160.4,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 198013]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 18.3752,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 81,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 22603]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 100000
+      },
+      "price": 131.8388,
+      "fees": {
+        "kas_spend": 0.00175281,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [758.50000247, 100000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 165.4,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00313175,
+        "btc_fund": 0
+      },
+      "locks": [1, 145]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 10
+      },
+      "price": 66.83,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 100,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [10.00181, 769]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 172.6067,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [29.13560135, 5009]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 191.74,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [5.22242125, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 21.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1, 20]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 5009
+      },
+      "price": 193.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00240845,
+        "btc_fund": 0
+      },
+      "locks": [25.95095942, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 16375.42895757
+      },
+      "price": 39.78,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [16375.43076757, 651416]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 74.8,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 193,
+        "kas_fund": 0.00968652,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 92147]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 25.3,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00747836,
+        "btc_fund": 0
+      },
+      "locks": [1, 25]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 184.8,
+      "fees": {
+        "kas_spend": 0.00988988,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 228132]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 27.47,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 342,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 33569]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 195.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [5.13514834, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 100
+      },
+      "price": 53.0,
+      "fees": {
+        "kas_spend": 0.00091322,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [100, 5279]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 4946512
+      },
+      "price": 188.3,
+      "fees": {
+        "kas_spend": 0.00912825,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00918945,
+        "btc_fund": 0
+      },
+      "locks": [26269.30573354, 4946512]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 100000
+      },
+      "price": 95.5,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00883303,
+        "btc_fund": 0
+      },
+      "locks": [1047.33165294, 100000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 100000
+      },
+      "price": 175.1276,
+      "fees": {
+        "kas_spend": 0.00106368,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [571.01328563, 100000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 100000
+      },
+      "price": 102.89,
+      "fees": {
+        "kas_spend": 0.00760408,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [971.92907362, 100000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 138.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 170359]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 141.0,
+      "fees": {
+        "kas_spend": 0.00698403,
+        "btc_spend": 0,
+        "ln_fee": 391,
+        "kas_fund": 0.00236611,
+        "btc_fund": 0
+      },
+      "locks": [9.87223226, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 152.56,
+      "fees": {
+        "kas_spend": 0.00547783,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00694887,
+        "btc_fund": 0
+      },
+      "locks": [32.83846158, 5009]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 10
+      },
+      "price": 155.2,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [10, 1532]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 10
+      },
+      "price": 149.1,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 24,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [10, 1466]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 2177.3
+      },
+      "price": 129.2,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00360654,
+        "btc_fund": 0
+      },
+      "locks": [2177.3, 281305]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 15.61,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [64.06330904, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1
+      },
+      "price": 194.0,
+      "fees": {
+        "kas_spend": 0.00828761,
+        "btc_spend": 0,
+        "ln_fee": 172,
+        "kas_fund": 0.00269665,
+        "btc_fund": 0
+      },
+      "locks": [1.00828761, 369]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 5009
+      },
+      "price": 58.8,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [85.18502782, 5009]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 137.5,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1, 136]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1
+      },
+      "price": 135.7,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00719543,
+        "btc_fund": 0
+      },
+      "locks": [1.001815, 157]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 10
+      },
+      "price": 160.04,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 79,
+        "kas_fund": 0.00605916,
+        "btc_fund": 0
+      },
+      "locks": [10, 1681]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 187.9017,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00138217,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 231964]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 10
+      },
+      "price": 52.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00797609,
+        "btc_fund": 0
+      },
+      "locks": [10, 520]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 100000
+      },
+      "price": 79.81,
+      "fees": {
+        "kas_spend": 0.00612298,
+        "btc_spend": 0,
+        "ln_fee": 319,
+        "kas_fund": 0.00948806,
+        "btc_fund": 0
+      },
+      "locks": [1252.9663295, 100000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 100
+      },
+      "price": 80.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 262,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [100.00181, 8263]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 102.9,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00592751,
+        "btc_fund": 0
+      },
+      "locks": [48.87269194, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 10
+      },
+      "price": 158.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [10, 1600]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 47.7893,
+      "fees": {
+        "kas_spend": 0.0040787,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1, 46]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1591688
+      },
+      "price": 190.0,
+      "fees": {
+        "kas_spend": 0.00312615,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00545949,
+        "btc_fund": 0
+      },
+      "locks": [8377.31365247, 1591688]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 8.62,
+      "fees": {
+        "kas_spend": 0.0092531,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 10641]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 1270788
+      },
+      "price": 61.0,
+      "fees": {
+        "kas_spend": 0.00793725,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [20832.588116929997, 1270788]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 109.885,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 3,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [45.61313093, 5009]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 163.2,
+      "fees": {
+        "kas_spend": 0.00064735,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00046369,
+        "btc_fund": 0
+      },
+      "locks": [6.25064735, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 3529106
+      },
+      "price": 18.0255,
+      "fees": {
+        "kas_spend": 0.00628863,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [195784.08365926, 3529106]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 164.6483,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 444,
+        "kas_fund": 0.00082364,
+        "btc_fund": 0
+      },
+      "locks": [8.77020899, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 10
+      },
+      "price": 62.32,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 22,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [10.001815, 646]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 30.4,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [164.77154685, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 6451.45
+      },
+      "price": 147.2,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [6451.451814999999, 949655]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 49.83,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.0083684,
+        "btc_fund": 0
+      },
+      "locks": [20.08830023, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 100000
+      },
+      "price": 197.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [507.61421319, 100000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 100
+      },
+      "price": 72.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 75,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [100.00181, 7276]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 100
+      },
+      "price": 111.0978,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [100.001815, 11131]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 10
+      },
+      "price": 50.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [10.001815, 501]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 44802.0
+      },
+      "price": 178.105,
+      "fees": {
+        "kas_spend": 0.00809841,
+        "btc_spend": 0,
+        "ln_fee": 385,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [44802.00809841, 7979847]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 153.4766,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [6.51746625, 1000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 172.63,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [29.13166889, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 1000
+      },
+      "price": 179.1,
+      "fees": {
+        "kas_spend": 0.00707886,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00715988,
+        "btc_fund": 0
+      },
+      "locks": [5.5763130400000005, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1
+      },
+      "price": 33.0,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00328645,
+        "btc_fund": 0
+      },
+      "locks": [1.001815, 54]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 100000
+      },
+      "price": 35.1,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00826641,
+        "btc_fund": 0
+      },
+      "locks": [2848.99458259, 100000]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 4602823
+      },
+      "price": 170.0,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 439,
+        "kas_fund": 0.00421372,
+        "btc_fund": 0
+      },
+      "locks": [27078.01176471, 4602823]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 2005392
+      },
+      "price": 124.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 150,
+        "kas_fund": 0.00122992,
+        "btc_fund": 0
+      },
+      "locks": [16173.72761646, 2005392]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 176.93,
+      "fees": {
+        "kas_spend": 0.00119157,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1234.50119157, 218421]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 5009
+      },
+      "price": 151.5,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [33.06270627, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 16143.0
+      },
+      "price": 100.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [16143.00181, 1614302]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 1000
+      },
+      "price": 88.98,
+      "fees": {
+        "kas_spend": 0.001815,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [11.46506517, 1000]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 14246.3273794
+      },
+      "price": 72.5,
+      "fees": {
+        "kas_spend": 0.00781085,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0.00304225,
+        "btc_fund": 0
+      },
+      "locks": [14246.33519025, 1032861]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "sat": 5009
+      },
+      "price": 165.64,
+      "fees": {
+        "kas_spend": 0.00227621,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [30.24859353, 5009]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 100
+      },
+      "price": 125.0,
+      "fees": {
+        "kas_spend": 0.0013164,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [100.0013164, 12521]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 1
+      },
+      "price": 46.784,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.00664184,
+        "btc_fund": 0
+      },
+      "locks": [1.00181, 68]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 4690106
+      },
+      "price": 79.0,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [59368.42833274, 4690106]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1234.5
+      },
+      "price": 28.3,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 1,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [1234.5, 34935]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "kas": 100
+      },
+      "price": 143.23,
+      "fees": {
+        "kas_spend": 0,
+        "btc_spend": 0,
+        "ln_fee": 300,
+        "kas_fund": 0,
+        "btc_fund": 0
+      },
+      "locks": [100, 14623]
+    },
+    {
+      "swapType": "kas2sat",
+      "named": {
+        "kas": 1
+      },
+      "price": 182.8346,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 350,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": null
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 3148804
+      },
+      "price": 129.0,
+      "fees": {
+        "kas_spend": 0.00627327,
+        "btc_spend": 0,
+        "ln_fee": 0,
+        "kas_fund": 0.00765123,
+        "btc_fund": 0
+      },
+      "locks": [24409.3256821, 3148804]
+    },
+    {
+      "swapType": "sat2kas",
+      "named": {
+        "sat": 100000
+      },
+      "price": 17.4607,
+      "fees": {
+        "kas_spend": 0.00181,
+        "btc_spend": 0,
+        "ln_fee": 20,
+        "kas_fund": 0.002047,
+        "btc_fund": 0
+      },
+      "locks": [5727.14520368, 100000]
+    }
+  ],
+  "canonical": [
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":0,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":1,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":-1,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":100,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":1000000000000000,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":100000000000000000000,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":0.5,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":100.001815,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":0.001815,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":0.0001,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":0.00012345,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":1234567.89012345,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":9999999999999998.0,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":1e+16,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":1e-05,\"sat_amount\":null}",
+      "portable": false
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":9.999e-05,\"sat_amount\":null}",
+      "portable": false
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":1e+21,\"sat_amount\":null}",
+      "portable": false
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":2.5e-07,\"sat_amount\":null}",
+      "portable": false
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":709332.341,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":678915.569,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":93551.98,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":880878.9,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":418119.0342,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":906426.061,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":106997.20467,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":188337.1,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":915579.884345,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":561737.8,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":261588.08482393,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":454886.7,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":655538.3,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":248695.392,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":499874.041926,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":184191.552,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":458034.578,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":879665.9,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":134394.7807,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":12551.6019972,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":323181.4699,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":620905.72,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":464502.991721,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":880649.3878,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":881051.87,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":269516.8,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":2163.035,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":730415.1623,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":210911.7509,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":158872.8514,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":69612.539,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":228921.735391,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":908534.07982,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":907831.24976,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":680381.89138,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":585947.93872,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":115268.165,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":576190.194515,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":442080.5,\"sat_amount\":null}",
+      "portable": true
+    },
+    {
+      "text": "{\"swap_type\":\"kas2sat\",\"kas_amount\":362738.039,\"sat_amount\":null}",
+      "portable": true
+    }
+  ]
+}

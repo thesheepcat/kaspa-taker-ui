@@ -15,35 +15,34 @@ This application demonstrates how atomic swaps between Bitcoin Lightning Network
 
 ## 📋 Prerequisites
 
-- Node.js and npm installed
-- Tor daemon running (for privacy)
-- Small amounts of Bitcoin LN for testing
+- Node.js 22.12+ and npm
+- Tor daemon running on `127.0.0.1:9050` (makers are reached only through Tor)
+- Small amounts of Bitcoin LN and KAS for testing
 
 ## 🚀 Getting Started
 
-### 1. Clone the Repository
 ```bash
 git clone https://github.com/thesheepcat/kaspa-taker-ui.git
-cd kaspaswap-taker-ui
-```
-
-### 2. Install Dependencies
-```bash
+cd kaspa-taker-ui
 npm install
 ```
 
-### 3. Start Tor Daemon
-Ensure Tor is running on the default address:
-```
-127.0.0.1:9050
-```
+### Run in debug mode
 
-### 4. Launch Application
 ```bash
-npm start
+npm run dev
 ```
 
-The application will start as an Electron-wrapped webapp.
+Starts Vite with hot reload and opens the Electron window (DevTools available).
+
+### Build for release
+
+```bash
+npm run electron:linux   # Linux x64 → release/
+npm run electron:win     # Windows x64 → release/
+```
+
+To publish a GitHub release, set `version` in `package.json`, push it, then run **Actions → Release → Run workflow**. It builds Linux (AppImage, deb) and Windows (installer, portable) packages and publishes them as release `v<version>`.
 
 ---
 

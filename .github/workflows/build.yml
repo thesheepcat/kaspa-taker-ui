@@ -1,0 +1,40 @@
+name: Build
+
+# Pull requests and pushes: checks (typecheck, lint, unit + integration tests, smoke run of the real app).
+# Packaging and GitHub releases: release.yml.
+# The mainnet end-to-end suite (npm run test:e2e) needs Tor, funds and a person, so it never runs here.
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/master' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      # The Kaspa WASM SDK pinned in wasm.lock.json (SHA-256 checked); typecheck needs its kaspa.d.ts.
+      - run: npm run wasm:fetch
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - name: Install Electron with its sandbox helper
+        run: |
+          npx install-electron
+          sudo chown root:root node_modules/electron/dist/chrome-sandbox
+          sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
+      - run: xvfb-run -a npm run test:smoke
