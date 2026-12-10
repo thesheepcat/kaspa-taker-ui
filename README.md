@@ -42,7 +42,7 @@ npm run electron:linux   # Linux x64 → release/
 npm run electron:win     # Windows x64 → release/
 ```
 
-Every push to `master` publishes a GitHub release `v<version>` (Linux AppImage and deb, Windows installer and portable), with `version` taken from `package.json`. Bump it to publish a new release; an already released version is skipped.
+Every push to `master` runs the checks and then publishes a GitHub release `v<version>` (Linux AppImage and deb, Windows installer and portable), with `version` taken from `package.json`. Bump it to publish a new release; an already released version is skipped.
 
 ---
 
