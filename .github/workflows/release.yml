@@ -1,9 +1,11 @@
 name: Release
 
-# Run it by hand (Actions → Release → Run workflow). It packages the app for Linux and Windows and publishes
-# a GitHub release tagged v<version>, where <version> is the "version" field of package.json.
-# Bump that field first: the run stops if the tag already exists.
+# Every push to master (merges included) packages the app for Linux and Windows and publishes a GitHub release
+# tagged v<version>, where <version> is the "version" field of package.json. If that release already exists the
+# run skips packaging: bump the version to publish a new one. It can also be started by hand.
 on:
+  push:
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -18,21 +20,26 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       version: ${{ steps.v.outputs.version }}
+      exists: ${{ steps.tag.outputs.exists }}
     steps:
       - uses: actions/checkout@v7
       - id: v
         run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
-      - name: Stop if the tag already exists
+      - id: tag
+        name: Skip if this version is already released
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           if gh api "repos/${{ github.repository }}/git/ref/tags/v${{ steps.v.outputs.version }}" >/dev/null 2>&1; then
-            echo "::error::Tag v${{ steps.v.outputs.version }} exists: bump the version in package.json"
-            exit 1
+            echo "::notice::v${{ steps.v.outputs.version }} is already released: bump the version in package.json to publish a new one"
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
           fi
 
   package:
     needs: version
+    if: needs.version.outputs.exists == 'false'
     strategy:
       matrix:
         include:
