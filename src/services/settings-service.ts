@@ -2,7 +2,7 @@ import { DEFAULT_SETTINGS, parseSettings, type Settings } from '@/core/settings'
 import { atom } from './atom';
 import { bridge } from './bridge';
 import { reconnectChain } from './chain-service';
-import { discovery } from './discovery-service';
+import { discovery, restartDiscovery } from './discovery-service';
 import { checkTor } from './tor-service';
 
 export const settingsState = atom<Settings>(DEFAULT_SETTINGS);
@@ -26,6 +26,8 @@ export async function updateSettings(patch: Partial<Settings>): Promise<void> {
     discovery()?.reconnect();
     void checkTor();
   }
-  if (next.seeds.join() !== prev.seeds.join()) discovery()?.setSeeds(next.seeds);
+  if (next.discovery !== prev.discovery || next.offersNodeUrl !== prev.offersNodeUrl) {
+    void restartDiscovery(next).catch(() => undefined);
+  } else if (next.seeds.join() !== prev.seeds.join()) discovery()?.setSeeds(next.seeds);
   if (JSON.stringify(next.node) !== JSON.stringify(prev.node)) void reconnectChain(next.node).catch(() => undefined);
 }

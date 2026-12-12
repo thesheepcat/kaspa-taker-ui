@@ -48,6 +48,8 @@ export interface DiscoverySnapshot {
   connecting: number;
   /** Only stale hellos/pings arrive: the system clock is probably wrong (the 60 s rule depends on it). */
   clockSkewSuspected: boolean;
+  /** Why makers cannot be listed right now (p2p-offers node unreachable or refusing). */
+  error?: string;
 }
 
 interface Connection {

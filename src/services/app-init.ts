@@ -15,7 +15,7 @@ export function initApp(): Promise<void> {
   started ??= (async () => {
     const settings = await loadSettings();
     startTorMonitor();
-    await startDiscovery(settings.seeds);
+    await startDiscovery(settings);
     startChain(settings.node);
     vaultState.subscribe(() => {
       if (vaultState.get().phase === 'unlocked') {

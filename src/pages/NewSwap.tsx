@@ -185,7 +185,7 @@ export function NewSwapPage() {
   const makers = useMemo(() => discovery.makers.filter((m) => m.online && m.swapEndpoint), [discovery.makers]);
 
   const [makerKey, setMakerKey] = useState(params.get('maker') ?? '');
-  const [direction, setDirection] = useState<SwapType>('sat2kas');
+  const [direction, setDirection] = useState<SwapType>(params.get('direction') === 'kas2sat' ? 'kas2sat' : 'sat2kas');
   const [unit, setUnit] = useState<Unit>('kas');
   const [amount, setAmount] = useState('');
   const [address, setAddress] = useState('');

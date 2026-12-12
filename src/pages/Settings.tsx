@@ -18,6 +18,7 @@ import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { PasswordInput } from '@/components/common/PasswordInput';
+import { useDiscovery } from '@/services/discovery-service';
 import { DEFAULT_SEEDS, DEFAULT_SETTINGS, ONION_P2P_ENDPOINT, TOR_HOST, type Settings } from '@/core/settings';
 import { MIN_PASSWORD_LENGTH, WrongPassword } from '@/core/vault/vault';
 import { useAtom } from '@/services/atom';
@@ -202,6 +203,83 @@ function NodeCard() {
               Save
             </Button>
           </div>
+        </CardFooter>
+      </form>
+    </Card>
+  );
+}
+
+const OFFERS_NODE_URL = /^wss?:\/\/[^\s]+$/;
+
+function DiscoveryCard() {
+  const settings = useAtom(settingsState);
+  const p2p = useDiscovery();
+  const [mode, setMode] = useState(settings.discovery);
+  const [url, setUrl] = useState(settings.offersNodeUrl);
+  const valid = mode === 'satkas' || OFFERS_NODE_URL.test(url);
+  const dirty = mode !== settings.discovery || (mode === 'offers-node' && url !== settings.offersNodeUrl);
+
+  async function submit(e: FormEvent) {
+    e.preventDefault();
+    if (!valid) return;
+    try {
+      await updateSettings({ discovery: mode, offersNodeUrl: url });
+      toast.success('Discovery saved; reconnecting');
+    } catch (err) {
+      toast.error('Could not save', { description: message(err) });
+    }
+  }
+
+  const online = p2p.makers.filter((m) => m.online).length;
+  return (
+    <Card>
+      <form onSubmit={(e) => void submit(e)} aria-label="Maker discovery">
+        <CardHeader>
+          <CardTitle>Maker discovery</CardTitle>
+          <CardDescription>
+            Where maker offers come from. satkas P2P reaches the makers&apos; nodes through Tor; a p2p-offers node is a
+            local daemon that follows the offer network for you. Swaps always reach makers through Tor.
+          </CardDescription>
+        </CardHeader>
+        <CardContent className="mt-4 space-y-4">
+          <ToggleGroup
+            type="single"
+            variant="outline"
+            aria-label="Discovery source"
+            value={mode}
+            onValueChange={(v) => v && setMode(v as Settings['discovery'])}
+          >
+            <ToggleGroupItem value="satkas">satkas P2P (Tor)</ToggleGroupItem>
+            <ToggleGroupItem value="offers-node">p2p-offers node</ToggleGroupItem>
+          </ToggleGroup>
+          {mode === 'offers-node' && (
+            <div className="space-y-2">
+              <Label htmlFor="offers-node-url">JSON-RPC URL</Label>
+              <Input
+                id="offers-node-url"
+                placeholder="ws://127.0.0.1:9470"
+                value={url}
+                aria-invalid={!OFFERS_NODE_URL.test(url)}
+                onChange={(e) => setUrl(e.target.value.trim())}
+              />
+              <p className="text-xs text-muted-foreground">
+                The node needs JSON-RPC enabled, no cookie, and this app&apos;s origin in allowed_origins.
+              </p>
+            </div>
+          )}
+        </CardContent>
+        <CardFooter className="mt-4 justify-between gap-2">
+          <div role="status" className="min-w-0 truncate text-sm">
+            {!dirty &&
+              (p2p.error ? (
+                <span className="text-destructive">{p2p.error}</span>
+              ) : (
+                `${online} maker${online === 1 ? '' : 's'} online`
+              ))}
+          </div>
+          <Button type="submit" disabled={!valid || !dirty}>
+            Save
+          </Button>
         </CardFooter>
       </form>
     </Card>
@@ -531,12 +609,14 @@ function AppearanceCard() {
 }
 
 export function SettingsPage() {
+  const settings = useAtom(settingsState);
   return (
     <div className="mx-auto max-w-3xl space-y-6">
       <h1 className="text-2xl font-semibold">Settings</h1>
       <TorCard />
       <NodeCard />
-      <SeedsCard />
+      <DiscoveryCard />
+      {settings.discovery === 'satkas' && <SeedsCard />}
       <AdvancedCard />
       <VaultCard />
       <AppearanceCard />

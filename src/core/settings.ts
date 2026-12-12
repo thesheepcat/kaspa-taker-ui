@@ -36,6 +36,12 @@ export const Settings = z.object({
   tor: Tor.catch({ host: '127.0.0.1', port: 9050 }),
   seeds: z.array(z.string().regex(ONION_P2P_ENDPOINT)).max(20).catch(DEFAULT_SEEDS),
   node: Node.catch({ kind: 'resolver' }),
+  /** Where maker offers come from: satkas P2P over Tor, or a local p2p-offers node over JSON-RPC. */
+  discovery: z.enum(['satkas', 'offers-node']).catch('satkas'),
+  offersNodeUrl: z
+    .string()
+    .regex(/^wss?:\/\/[^\s]+$/)
+    .catch('ws://127.0.0.1:9470'),
   minDaaConfirmations: z.number().int().min(10).max(10_000).catch(DEFAULT_MIN_DAA_CONFIRMATIONS),
   kas2satMinInvoiceMinutes: z
     .number()
