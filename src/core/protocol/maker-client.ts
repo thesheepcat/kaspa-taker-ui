@@ -59,6 +59,15 @@ export class MakerClient {
     throw lastError instanceof Error ? lastError : new TransportError('Maker unreachable');
   }
 
+  /**
+   * The maker's current book for one swap type (satkas `price` without `p2p_price`), as the signed payload.
+   * Not retried: the caller polls again later.
+   */
+  async price(swapType: string, identityKey: string): Promise<unknown> {
+    const env = await this.call('price', { swap_type: swapType, p2p_price: null }, identityKey, 0);
+    return env.payload;
+  }
+
   /** Signed quote, locked by the maker to `identityKey` until `valid_until`. Retried once on transport errors. */
   async quote(payload: Record<string, unknown>, identityKey: string): Promise<Signed<Quote>> {
     const env = await this.call('quote', payload, identityKey, 1);

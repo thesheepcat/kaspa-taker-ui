@@ -55,3 +55,21 @@ export function kasInOffer(range: OfferRange, kas: number): boolean {
 export function impliedKasRange(range: OfferRange, sats: number): [number, number] {
   return [sats / range.maxPrice, sats / range.minPrice];
 }
+
+/**
+ * Tiers from a maker's `price` reply (satkas `query_price`): the whole book as `offers` {int_price: [price, min_kas,
+ * max_kas]}, or one level as `price` [price, min_kas, max_kas]. Malformed levels are dropped; null when none is left.
+ */
+export function tiersFromPriceReply(payload: unknown): OfferTier[] | null {
+  if (!payload || typeof payload !== 'object') return null;
+  const p = payload as { offers?: unknown; price?: unknown };
+  const levels: unknown[] =
+    p.offers && typeof p.offers === 'object' ? Object.values(p.offers) : Array.isArray(p.price) ? [p.price] : [];
+  const tiers = levels.flatMap((l) => {
+    if (!Array.isArray(l) || l.length < 3) return [];
+    const [price, min, max] = l as unknown[];
+    const r = Tier.safeParse({ price, min_amount: min, max_amount: max });
+    return r.success && r.data.min_amount <= r.data.max_amount ? [r.data] : [];
+  });
+  return tiers.length > 0 ? tiers.sort((a, b) => a.min_amount - b.min_amount) : null;
+}

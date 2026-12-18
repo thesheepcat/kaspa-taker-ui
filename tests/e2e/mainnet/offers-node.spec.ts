@@ -1,4 +1,4 @@
-// Maker discovery through a local p2p-offers node (JSON-RPC over WebSocket, no cookie, origin app://taker).
+// Maker discovery through a local p2p-market-discovery node (JSON-RPC over WebSocket, no cookie, origin app://taker).
 // Opt-in: E2E_OFFERS_NODE=1 (URL in E2E_OFFERS_NODE_URL, default ws://127.0.0.1:9470). Checks `status` from the
 // app's own origin, switches discovery to the node, then reports the makers every 30 s for E2E_MONITOR_MIN minutes.
 import { expect, test } from '@playwright/test';
@@ -9,8 +9,8 @@ const URL = process.env.E2E_OFFERS_NODE_URL ?? 'ws://127.0.0.1:9470';
 const MONITOR_MIN = Number(process.env.E2E_MONITOR_MIN ?? '30');
 const log = (line: string) => process.stdout.write(`${new Date().toISOString().slice(11, 19)} ${line}\n`);
 
-test('p2p-offers node: status from app://taker, then makers on the Markets page', async () => {
-  test.skip(!process.env.E2E_OFFERS_NODE, 'Set E2E_OFFERS_NODE=1 with a p2p-offers node running');
+test('p2p-market-discovery node: status from app://taker, then makers and their prices on the Markets page', async () => {
+  test.skip(!process.env.E2E_OFFERS_NODE, 'Set E2E_OFFERS_NODE=1 with a p2p-market-discovery node running');
   test.setTimeout((MONITOR_MIN + 5) * 60_000);
   const taker = await Taker.start(swapProfile('offers-node'));
   try {
@@ -41,10 +41,10 @@ test('p2p-offers node: status from app://taker, then makers on the Markets page'
 
     await taker.goto('Settings');
     const card = taker.page.getByRole('form', { name: 'Maker discovery' });
-    await card.getByRole('radio', { name: 'p2p-offers node' }).click();
+    await card.getByRole('radio', { name: 'p2p-market-discovery node' }).click();
     await card.getByLabel('JSON-RPC URL').fill(URL);
     await card.getByRole('button', { name: 'Save' }).click();
-    log('DISCOVERY switched to the p2p-offers node');
+    log('DISCOVERY switched to the p2p-market-discovery node');
 
     const end = Date.now() + MONITOR_MIN * 60_000;
     let last = '';

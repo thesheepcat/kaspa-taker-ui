@@ -160,7 +160,13 @@ export function MarketsPage() {
                         </>
                       ) : (
                         <TableCell colSpan={2} className="text-right text-xs text-muted-foreground">
-                          No {DIRECTION_LABEL[side]} offers
+                          {m.directions?.includes(side) && m.prices === 'pending'
+                            ? 'Fetching prices…'
+                            : m.directions?.includes(side) && m.prices === 'unavailable'
+                              ? m.swapEndpoint
+                                ? 'Prices unavailable: the maker did not answer'
+                                : 'No Tor swap address: cannot ask for prices'
+                              : `No ${DIRECTION_LABEL[side]} offers`}
                         </TableCell>
                       )}
                       <TableCell className="text-right align-top">

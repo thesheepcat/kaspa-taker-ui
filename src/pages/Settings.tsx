@@ -237,8 +237,9 @@ function DiscoveryCard() {
         <CardHeader>
           <CardTitle>Maker discovery</CardTitle>
           <CardDescription>
-            Where maker offers come from. satkas P2P reaches the makers&apos; nodes through Tor; a p2p-offers node is a
-            local daemon that follows the offer network for you. Swaps always reach makers through Tor.
+            Where makers are found. satkas P2P reaches the makers&apos; nodes through Tor; a p2p-market-discovery node
+            is a local daemon that follows which makers are online, and the app then asks each one for its prices
+            through Tor every 30 seconds. Swaps always reach makers through Tor.
           </CardDescription>
         </CardHeader>
         <CardContent className="mt-4 space-y-4">
@@ -250,7 +251,7 @@ function DiscoveryCard() {
             onValueChange={(v) => v && setMode(v as Settings['discovery'])}
           >
             <ToggleGroupItem value="satkas">satkas P2P (Tor)</ToggleGroupItem>
-            <ToggleGroupItem value="offers-node">p2p-offers node</ToggleGroupItem>
+            <ToggleGroupItem value="offers-node">p2p-market-discovery node</ToggleGroupItem>
           </ToggleGroup>
           {mode === 'offers-node' && (
             <div className="space-y-2">

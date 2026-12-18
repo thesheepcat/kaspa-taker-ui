@@ -2,10 +2,13 @@ import { useSyncExternalStore } from 'react';
 import { Directory } from '@/core/p2p/directory';
 import { Discovery, type DiscoverySnapshot } from '@/core/p2p/discovery';
 import { OffersNodeDiscovery } from '@/core/p2p/offers-node';
+import { tiersFromPriceReply } from '@/core/p2p/offers';
+import { MakerClient } from '@/core/protocol/maker-client';
+import { kaspa } from '@/core/wasm';
 import type { Settings } from '@/core/settings';
 import { bridge } from './bridge';
 
-/** The maker source chosen in Settings: satkas P2P over Tor, or a local p2p-offers node. */
+/** The maker source chosen in Settings: satkas P2P over Tor, or a local p2p-market-discovery node. */
 type Source = Discovery | OffersNodeDiscovery;
 
 let instance: Source | null = null;
@@ -13,8 +16,30 @@ let unwatch: (() => void) | null = null;
 const listeners = new Set<() => void>();
 const notify = () => listeners.forEach((l) => l());
 
+let priceKey: string | null = null;
+function sessionKey(): string {
+  if (!priceKey) {
+    const kp = kaspa.Keypair.random();
+    try {
+      priceKey = kp.privateKey;
+    } finally {
+      kp.free();
+    }
+  }
+  return priceKey;
+}
+
 async function create(settings: Settings): Promise<Source> {
-  if (settings.discovery === 'offers-node') return new OffersNodeDiscovery({ url: settings.offersNodeUrl });
+  if (settings.discovery === 'offers-node') {
+    // Price requests are signed with a throwaway key of this session, never a swap's: the maker reserves its offers
+    // per key for a short while on every request.
+    const key = sessionKey();
+    return new OffersNodeDiscovery({
+      url: settings.offersNodeUrl,
+      fetchPrices: async (pubkey, endpoint, swapType) =>
+        tiersFromPriceReply(await new MakerClient(bridge().maker, endpoint, pubkey).price(swapType, key)),
+    });
+  }
   const taker = bridge();
   const stored = await taker.store.read('peers').catch(() => ({ data: null, backup: null }));
   return new Discovery({

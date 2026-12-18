@@ -5,6 +5,7 @@
 import { kaspa } from '@/core/wasm';
 import { xOnlyPubkey } from '@/core/protocol/envelope';
 import { Directory, isOnline, type MakerEntry } from './directory';
+import type { SwapType } from '@/core/protocol/schemas';
 import type { ServerHelloPayload } from '@/core/protocol/schemas';
 import { clientHello, emptyPeers, getPeers, parseLine, swapEndpointOf, type IncomingMessage } from './messages';
 
@@ -37,6 +38,10 @@ export interface DiscoveryOptions {
 export interface MakerView extends MakerEntry {
   online: boolean;
   connected: boolean;
+  /** Swap types the maker announced (p2p-market-discovery); satkas P2P makers carry them in `offersRaw`. */
+  directions?: SwapType[];
+  /** Whether prices were fetched from the maker (p2p-market-discovery only: the network carries none). */
+  prices?: 'pending' | 'ok' | 'unavailable';
 }
 
 export interface DiscoverySnapshot {
@@ -48,7 +53,7 @@ export interface DiscoverySnapshot {
   connecting: number;
   /** Only stale hellos/pings arrive: the system clock is probably wrong (the 60 s rule depends on it). */
   clockSkewSuspected: boolean;
-  /** Why makers cannot be listed right now (p2p-offers node unreachable or refusing). */
+  /** Why makers cannot be listed right now (p2p-market-discovery node unreachable or refusing). */
   error?: string;
 }
 
